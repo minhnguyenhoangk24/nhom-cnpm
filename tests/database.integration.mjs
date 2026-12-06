@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {initialize,PostgresRepository,getPool} from '../src/repository.mjs';import {execute,assertState} from '../src/domain.mjs';
+// Use a separate disposable Neon branch/database. No production reset.
+test('Neon: initialization, persisted read and rollback', {skip:!process.env.DATABASE_URL||process.env.ALLOW_DB_TESTS!=='1'},async()=>{await initialize();const r=new PostgresRepository();try{const before=await r.transact(s=>{assertState(s);return s.version;});await assert.rejects(r.transact(s=>{s.version++;throw Error('rollback probe')}));assert.equal(await r.transact(s=>s.version),before);}finally{await(await getPool()).end();}});

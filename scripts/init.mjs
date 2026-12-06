@@ -1,0 +1,1 @@
+import {initialize,getPool} from '../src/repository.mjs';try{await initialize();console.log('Neon schema and initial demo data ready (existing data preserved).');}finally{if(process.env.DATABASE_URL)await (await getPool()).end();}

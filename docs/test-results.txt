@@ -1,0 +1,222 @@
+
+> smart-emobility-hub@1.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: seed: valid unique IDs and capacity
+ok 1 - seed: valid unique IDs and capacity
+  ---
+  duration_ms: 3.338273
+  type: 'test'
+  ...
+# Subtest: T01: no candidates for impossible battery threshold
+ok 2 - T01: no candidates for impossible battery threshold
+  ---
+  duration_ms: 0.278781
+  type: 'test'
+  ...
+# Subtest: T03: concurrent booking serialized by local adapter
+ok 3 - T03: concurrent booking serialized by local adapter
+  ---
+  duration_ms: 1.754124
+  type: 'test'
+  ...
+# Subtest: T04: rollback on injected failure (local adapter)
+ok 4 - T04: rollback on injected failure (local adapter)
+  ---
+  duration_ms: 1.332269
+  type: 'test'
+  ...
+# Subtest: T05: dock timeout leaves trip active
+ok 5 - T05: dock timeout leaves trip active
+  ---
+  duration_ms: 0.432332
+  type: 'test'
+  ...
+# Subtest: T06: dock fault moves vehicle to MAINTENANCE
+ok 6 - T06: dock fault moves vehicle to MAINTENANCE
+  ---
+  duration_ms: 0.217678
+  type: 'test'
+  ...
+# Subtest: T07: charger fault affects existing request
+ok 7 - T07: charger fault affects existing request
+  ---
+  duration_ms: 0.635348
+  type: 'test'
+  ...
+# Subtest: T08: reschedule with no available ports remains pending
+ok 8 - T08: reschedule with no available ports remains pending
+  ---
+  duration_ms: 0.485101
+  type: 'test'
+  ...
+# Subtest: T09: dispatch excess quantity has no side effects
+ok 9 - T09: dispatch excess quantity has no side effects
+  ---
+  duration_ms: 1.743438
+  type: 'test'
+  ...
+# Subtest: T10/T11: partial failure only terminal after all items resolve
+ok 10 - T10/T11: partial failure only terminal after all items resolve
+  ---
+  duration_ms: 1.065607
+  type: 'test'
+  ...
+# Subtest: T12: cancel assigned releases all holds
+ok 11 - T12: cancel assigned releases all holds
+  ---
+  duration_ms: 1.58535
+  type: 'test'
+  ...
+# Subtest: T13: all five scenarios leave operational state unchanged
+ok 12 - T13: all five scenarios leave operational state unchanged
+  ---
+  duration_ms: 1.429355
+  type: 'test'
+  ...
+# Subtest: T14: stale recommendation rejected
+ok 13 - T14: stale recommendation rejected
+  ---
+  duration_ms: 1.053339
+  type: 'test'
+  ...
+# Subtest: arrival duplicate rejected without capacity change
+ok 14 - arrival duplicate rejected without capacity change
+  ---
+  duration_ms: 0.342797
+  type: 'test'
+  ...
+# Subtest: student cannot dispatch
+ok 15 - student cannot dispatch
+  ---
+  duration_ms: 0.418621
+  type: 'test'
+  ...
+# Subtest: other student cannot cancel reservation
+ok 16 - other student cannot cancel reservation
+  ---
+  duration_ms: 0.254464
+  type: 'test'
+  ...
+# Subtest: reservation expiry releases vehicle
+ok 17 - reservation expiry releases vehicle
+  ---
+  duration_ms: 0.261484
+  type: 'test'
+  ...
+# Subtest: parking consumes capacity, return consumes own hold
+ok 18 - parking consumes capacity, return consumes own hold
+  ---
+  duration_ms: 0.386292
+  type: 'test'
+  ...
+# Subtest: charging allocation has unique ports and queue
+ok 19 - charging allocation has unique ports and queue
+  ---
+  duration_ms: 0.326002
+  type: 'test'
+  ...
+# Subtest: charging request and session separate
+ok 20 - charging request and session separate
+  ---
+  duration_ms: 0.294394
+  type: 'test'
+  ...
+# Subtest: valid recommendation is explicit and creates assigned order
+ok 21 - valid recommendation is explicit and creates assigned order
+  ---
+  duration_ms: 0.346683
+  type: 'test'
+  ...
+# Subtest: all transfers failed yields FAILED
+ok 22 - all transfers failed yields FAILED
+  ---
+  duration_ms: 0.246531
+  type: 'test'
+  ...
+# Subtest: quantity and equal Hub validation
+ok 23 - quantity and equal Hub validation
+  ---
+  duration_ms: 0.19216
+  type: 'test'
+  ...
+# Subtest: booking and dispatch cannot take same vehicle
+ok 24 - booking and dispatch cannot take same vehicle
+  ---
+  duration_ms: 0.66333
+  type: 'test'
+  ...
+# Subtest: UC02: SearchService filters Hub, type, battery and alternatives without writes
+ok 25 - UC02: SearchService filters Hub, type, battery and alternatives without writes
+  ---
+  duration_ms: 0.433503
+  type: 'test'
+  ...
+# Subtest: UC04: preview is read-only and subsequent stale confirmation rejected
+ok 26 - UC04: preview is read-only and subsequent stale confirmation rejected
+  ---
+  duration_ms: 0.385341
+  type: 'test'
+  ...
+# Subtest: UC07: return preview respects own hold and does not mutate
+ok 27 - UC07: return preview respects own hold and does not mutate
+  ---
+  duration_ms: 0.460965
+  type: 'test'
+  ...
+# Subtest: UC07: low battery return requires charging and stays out of available set
+ok 28 - UC07: low battery return requires charging and stays out of available set
+  ---
+  duration_ms: 0.366752
+  type: 'test'
+  ...
+# Subtest: UC10: missing or mismatched charger ACK cannot create session
+ok 29 - UC10: missing or mismatched charger ACK cannot create session
+  ---
+  duration_ms: 0.604191
+  type: 'test'
+  ...
+# Subtest: UC10: repeated charger failure does not duplicate incident
+ok 30 - UC10: repeated charger failure does not duplicate incident
+  ---
+  duration_ms: 0.264489
+  type: 'test'
+  ...
+# Subtest: UC07/08: returned low-battery shared vehicle can complete simulated charging
+ok 31 - UC07/08: returned low-battery shared vehicle can complete simulated charging
+  ---
+  duration_ms: 0.344149
+  type: 'test'
+  ...
+# Subtest: HTTP: auth, cookie, role enforcement, persisted operation, logout
+ok 32 - HTTP: auth, cookie, role enforcement, persisted operation, logout
+  ---
+  duration_ms: 94.605251
+  type: 'test'
+  ...
+# Subtest: T02: unavailable repository returns controlled error, never fabricated state
+ok 33 - T02: unavailable repository returns controlled error, never fabricated state
+  ---
+  duration_ms: 13.666504
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 244.33658
+
+> smart-emobility-hub@1.1.0 build
+> npm run check
+
+
+> smart-emobility-hub@1.1.0 check
+> node scripts/check.mjs
+
+JavaScript syntax OK
+PASS: browser DOM + actual Node API, student return/search/booking/pickup, private charging, operator partial dispatch/simulation; no page errors. Mode: offline-render HTTP bridge
