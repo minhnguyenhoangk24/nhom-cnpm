@@ -1,3 +1,5 @@
+deploy 
+
 # Smart E-Mobility Hub
 
 **HCMUT · Software Engineering · VNU-HCM urban area**
