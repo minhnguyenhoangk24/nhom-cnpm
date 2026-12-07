@@ -1,0 +1,332 @@
+
+> smart-emobility-hub@1.3.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: v1.3 collections are initialized
+ok 1 - v1.3 collections are initialized
+  ---
+  duration_ms: 1.798257
+  type: 'test'
+  ...
+# Subtest: bookmark toggles persist per user and reject invalid hubs and operators
+ok 2 - bookmark toggles persist per user and reject invalid hubs and operators
+  ---
+  duration_ms: 4.823491
+  type: 'test'
+  ...
+# Subtest: notice reads respect audience and are idempotent
+ok 3 - notice reads respect audience and are idempotent
+  ---
+  duration_ms: 0.831762
+  type: 'test'
+  ...
+# Subtest: mark all only reads visible published notices
+ok 4 - mark all only reads visible published notices
+  ---
+  duration_ms: 0.818822
+  type: 'test'
+  ...
+# Subtest: ratings require completed owned resource and valid integer score
+ok 5 - ratings require completed owned resource and valid integer score
+  ---
+  duration_ms: 0.813614
+  type: 'test'
+  ...
+# Subtest: charging rating is tied to a completed charging request
+ok 6 - charging rating is tied to a completed charging request
+  ---
+  duration_ms: 1.283942
+  type: 'test'
+  ...
+# Subtest: work order lifecycle does not silently recover hardware
+ok 7 - work order lifecycle does not silently recover hardware
+  ---
+  duration_ms: 0.954607
+  type: 'test'
+  ...
+# Subtest: work order validates incident and assignment, supports cancellation
+ok 8 - work order validates incident and assignment, supports cancellation
+  ---
+  duration_ms: 0.429697
+  type: 'test'
+  ...
+# Subtest: seed: valid unique IDs and capacity
+ok 9 - seed: valid unique IDs and capacity
+  ---
+  duration_ms: 3.663756
+  type: 'test'
+  ...
+# Subtest: T01: no candidates for impossible battery threshold
+ok 10 - T01: no candidates for impossible battery threshold
+  ---
+  duration_ms: 0.475135
+  type: 'test'
+  ...
+# Subtest: T03: concurrent booking serialized by local adapter
+ok 11 - T03: concurrent booking serialized by local adapter
+  ---
+  duration_ms: 2.299281
+  type: 'test'
+  ...
+# Subtest: T04: rollback on injected failure (local adapter)
+ok 12 - T04: rollback on injected failure (local adapter)
+  ---
+  duration_ms: 0.755618
+  type: 'test'
+  ...
+# Subtest: T05: dock timeout leaves trip active
+ok 13 - T05: dock timeout leaves trip active
+  ---
+  duration_ms: 0.692712
+  type: 'test'
+  ...
+# Subtest: T06: dock fault moves vehicle to MAINTENANCE
+ok 14 - T06: dock fault moves vehicle to MAINTENANCE
+  ---
+  duration_ms: 0.372881
+  type: 'test'
+  ...
+# Subtest: T07: charger fault affects existing request
+ok 15 - T07: charger fault affects existing request
+  ---
+  duration_ms: 0.984892
+  type: 'test'
+  ...
+# Subtest: T08: reschedule with no available ports remains pending
+ok 16 - T08: reschedule with no available ports remains pending
+  ---
+  duration_ms: 0.746344
+  type: 'test'
+  ...
+# Subtest: T09: dispatch excess quantity has no side effects
+ok 17 - T09: dispatch excess quantity has no side effects
+  ---
+  duration_ms: 1.822819
+  type: 'test'
+  ...
+# Subtest: T10/T11: partial failure only terminal after all items resolve
+ok 18 - T10/T11: partial failure only terminal after all items resolve
+  ---
+  duration_ms: 2.194053
+  type: 'test'
+  ...
+# Subtest: T12: cancel assigned releases all holds
+ok 19 - T12: cancel assigned releases all holds
+  ---
+  duration_ms: 0.406682
+  type: 'test'
+  ...
+# Subtest: T13: all five scenarios leave operational state unchanged
+ok 20 - T13: all five scenarios leave operational state unchanged
+  ---
+  duration_ms: 0.939545
+  type: 'test'
+  ...
+# Subtest: T14: stale recommendation rejected
+ok 21 - T14: stale recommendation rejected
+  ---
+  duration_ms: 0.829569
+  type: 'test'
+  ...
+# Subtest: arrival duplicate rejected without capacity change
+ok 22 - arrival duplicate rejected without capacity change
+  ---
+  duration_ms: 0.287963
+  type: 'test'
+  ...
+# Subtest: student cannot dispatch
+ok 23 - student cannot dispatch
+  ---
+  duration_ms: 0.314513
+  type: 'test'
+  ...
+# Subtest: other student cannot cancel reservation
+ok 24 - other student cannot cancel reservation
+  ---
+  duration_ms: 0.165249
+  type: 'test'
+  ...
+# Subtest: reservation expiry releases vehicle
+ok 25 - reservation expiry releases vehicle
+  ---
+  duration_ms: 0.145179
+  type: 'test'
+  ...
+# Subtest: parking consumes capacity, return consumes own hold
+ok 26 - parking consumes capacity, return consumes own hold
+  ---
+  duration_ms: 0.232711
+  type: 'test'
+  ...
+# Subtest: charging allocation has unique ports and queue
+ok 27 - charging allocation has unique ports and queue
+  ---
+  duration_ms: 0.361734
+  type: 'test'
+  ...
+# Subtest: charging request and session separate
+ok 28 - charging request and session separate
+  ---
+  duration_ms: 0.351759
+  type: 'test'
+  ...
+# Subtest: valid recommendation is explicit and creates assigned order
+ok 29 - valid recommendation is explicit and creates assigned order
+  ---
+  duration_ms: 0.307553
+  type: 'test'
+  ...
+# Subtest: all transfers failed yields FAILED
+ok 30 - all transfers failed yields FAILED
+  ---
+  duration_ms: 0.45165
+  type: 'test'
+  ...
+# Subtest: quantity and equal Hub validation
+ok 31 - quantity and equal Hub validation
+  ---
+  duration_ms: 0.302545
+  type: 'test'
+  ...
+# Subtest: booking and dispatch cannot take same vehicle
+ok 32 - booking and dispatch cannot take same vehicle
+  ---
+  duration_ms: 0.705192
+  type: 'test'
+  ...
+# Subtest: UC02: SearchService filters Hub, type, battery and alternatives without writes
+ok 33 - UC02: SearchService filters Hub, type, battery and alternatives without writes
+  ---
+  duration_ms: 0.417368
+  type: 'test'
+  ...
+# Subtest: UC04: preview is read-only and subsequent stale confirmation rejected
+ok 34 - UC04: preview is read-only and subsequent stale confirmation rejected
+  ---
+  duration_ms: 0.416607
+  type: 'test'
+  ...
+# Subtest: UC07: return preview respects own hold and does not mutate
+ok 35 - UC07: return preview respects own hold and does not mutate
+  ---
+  duration_ms: 0.43204
+  type: 'test'
+  ...
+# Subtest: UC07: low battery return requires charging and stays out of available set
+ok 36 - UC07: low battery return requires charging and stays out of available set
+  ---
+  duration_ms: 0.21882
+  type: 'test'
+  ...
+# Subtest: UC10: missing or mismatched charger ACK cannot create session
+ok 37 - UC10: missing or mismatched charger ACK cannot create session
+  ---
+  duration_ms: 0.542426
+  type: 'test'
+  ...
+# Subtest: UC10: repeated charger failure does not duplicate incident
+ok 38 - UC10: repeated charger failure does not duplicate incident
+  ---
+  duration_ms: 0.50493
+  type: 'test'
+  ...
+# Subtest: UC07/08: returned low-battery shared vehicle can complete simulated charging
+ok 39 - UC07/08: returned low-battery shared vehicle can complete simulated charging
+  ---
+  duration_ms: 0.535716
+  type: 'test'
+  ...
+# Subtest: extension tables are registered and empty in seed
+ok 40 - extension tables are registered and empty in seed
+  ---
+  duration_ms: 3.109411
+  type: 'test'
+  ...
+# Subtest: support ticket lifecycle and operator response
+ok 41 - support ticket lifecycle and operator response
+  ---
+  duration_ms: 4.131639
+  type: 'test'
+  ...
+# Subtest: ticket privacy and role enforcement
+ok 42 - ticket privacy and role enforcement
+  ---
+  duration_ms: 0.862558
+  type: 'test'
+  ...
+# Subtest: ticket payload rejects empty text, bad hub, category, oversized text
+ok 43 - ticket payload rejects empty text, bad hub, category, oversized text
+  ---
+  duration_ms: 0.313132
+  type: 'test'
+  ...
+# Subtest: announcement audience and archive privacy
+ok 44 - announcement audience and archive privacy
+  ---
+  duration_ms: 0.78399
+  type: 'test'
+  ...
+# Subtest: announcement validation and student publishing denied
+ok 45 - announcement validation and student publishing denied
+  ---
+  duration_ms: 0.326872
+  type: 'test'
+  ...
+# Subtest: preferences persist per account, cannot impersonate and can be updated
+ok 46 - preferences persist per account, cannot impersonate and can be updated
+  ---
+  duration_ms: 1.571084
+  type: 'test'
+  ...
+# Subtest: preference values and roles validated
+ok 47 - preference values and roles validated
+  ---
+  duration_ms: 0.27854
+  type: 'test'
+  ...
+# Subtest: aggregate slots show cross-account occupancy without booking identity, cancel releases slot
+ok 48 - aggregate slots show cross-account occupancy without booking identity, cancel releases slot
+  ---
+  duration_ms: 1.24277
+  type: 'test'
+  ...
+# Subtest: new activity records carry timestamps without changing seeded history
+ok 49 - new activity records carry timestamps without changing seeded history
+  ---
+  duration_ms: 2.15263
+  type: 'test'
+  ...
+# Subtest: HTTP: auth, cookie, role enforcement, persisted operation, logout
+ok 50 - HTTP: auth, cookie, role enforcement, persisted operation, logout
+  ---
+  duration_ms: 51.807841
+  type: 'test'
+  ...
+# Subtest: T02: unavailable repository returns controlled error, never fabricated state
+ok 51 - T02: unavailable repository returns controlled error, never fabricated state
+  ---
+  duration_ms: 15.164517
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 294.31939
+
+> smart-emobility-hub@1.3.0 build
+> npm run check
+
+
+> smart-emobility-hub@1.3.0 check
+> node scripts/check.mjs
+
+JavaScript syntax OK
+PASS: 7 v1.3 pages, bookmarks, rating, notice read state, operator maintenance, audit export, accent-insensitive navigation search, mobile overlay.
+PASS: 11 supplemental pages, persisted preferences, slot handoff, targeted announcements, ticket privacy and reply/close, mobile navigation.
+PASS: browser DOM + actual Node API, student return/search/booking/pickup, private charging, operator partial dispatch/simulation; no page errors. Mode: offline-render HTTP bridge

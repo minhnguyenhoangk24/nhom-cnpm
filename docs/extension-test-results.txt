@@ -1,0 +1,26 @@
+
+> smart-emobility-hub@1.2.0 build
+> npm run check
+
+
+> smart-emobility-hub@1.2.0 check
+> node scripts/check.mjs
+
+JavaScript syntax OK
+  duration_ms: 11.172755
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 190.737328
+
+Browser smoke test: PASS (offline-render HTTP bridge with actual Node API).
+11 extension pages, preferences, slot handoff, role-specific announcements, ticket privacy and reply/close, fleet CSV download, mobile navigation, original workflows.
+Direct Chromium navigation: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR).
+Neon and Vercel: NOT RUN (no deployment credentials).
