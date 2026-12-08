@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local configuration and secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local runtime artifacts
+coverage/
+.vercel/
